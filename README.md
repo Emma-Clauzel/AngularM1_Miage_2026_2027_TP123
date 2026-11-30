@@ -2,6 +2,9 @@
 
 Application web de gestion et d'écoute de pistes audio, réalisée avec Angular et une API Node.js/Express. Les métadonnées et les comptes sont stockés dans MongoDB ; les fichiers audio et les pochettes sont conservés localement par le serveur.
 
+## Lien de la vidéo : 
+https://youtu.be/E9A8Z_Sf7BQ
+
 ## Architecture
 
 Le dépôt est organisé en deux applications indépendantes :
